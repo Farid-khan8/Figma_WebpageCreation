@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Deep Thought - Technical Project Management</title>
+        <!-- Google Fonts Roboto -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <div class="logo-circle">
+                    <img src="images/logo.svg" alt="Deep Thought Logo" />
+                </div>
+                <!-- <div class="logo-text">
+                    DEEP <span class="highlight-blue">THOUGHT</span>
+                </div> -->
+            </div>
+            <div class="header-right">
+                <button class="icon-btn home" title="Home" aria-label="Home">
+                    &#8962;
+                </button>
+                <button
+                    class="icon-btn settings"
+                    title="Settings"
+                    aria-label="Settings"
+                >
+                    &#9881;
+                </button>
+                <button
+                    class="icon-btn notifications"
+                    title="Notifications"
+                    aria-label="Notifications"
+                >
+                    &#128276;
+                </button>
+                <img
+                    class="avatar"
+                    src="https://randomuser.me/api/portraits/women/68.jpg"
+                    alt="User Avatar"
+                />
+                <button
+                    class="icon-btn more"
+                    title="More Options"
+                    aria-label="More Options"
+                >
+                    &#8942;
+                </button>
+            </div>
+        </header>
+
+        <!-- Left Sidebar -->
+        <aside id="sidebar-left" class="sidebar-left">
+            <button
+                id="toggleSidebarBtn"
+                class="sidebar-circle-arrow"
+                aria-label="Toggle Sidebar"
+            >
+                &#10148;
+            </button>
+
+            <!-- Expanded content - visible only when expanded -->
+            <div
+                id="expandedContent"
+                class="expanded-content"
+                aria-hidden="true"
+            >
+                <div class="expanded-header">Journey Details</div>
+                <nav class="expanded-nav">
+                    <a href="#" tabindex="-1">Overview</a>
+                    <a href="#" tabindex="-1">Milestones</a>
+                    <a href="#" tabindex="-1">Progress</a>
+                    <a href="#" tabindex="-1">Settings</a>
+                </nav>
+            </div>
+
+            <div class="sidebar-rectangle">1</div>
+        </aside>
+
+        <!-- Right Sidebar -->
+        <aside
+            id="sidebar-right"
+            class="sidebar-right"
+            aria-label="Notice Board"
+        >
+            <button
+                id="closeNoticeBoardBtn"
+                class="notice-close-btn"
+                aria-label="Close Notice Board"
+            >
+                ×
+            </button>
+            <div class="notice-board-text">Notice Board</div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="page-title-row">
+                <h1>Technical Project Management</h1>
+                <button id="submitTaskBtn" class="submit-task-btn">
+                    Submit task
+                </button>
+            </div>
+
+            <section
+                class="desc-box"
+                aria-label="Explore the world of management"
+            >
+                <h2 id="task-title">Explore the world of management</h2>
+                <p id="task-desc">
+                    As a project manager, you play an important role in leading
+                    a project through initiation, planning, execution,
+                    monitoring, controlling and completion. How? Do you want to
+                    manage each and every step of your life?
+                </p>
+            </section>
+
+            <!-- Dynamic container for all task asset cards -->
+            <section id="dynamic-assets-container" class="cards-grid">
+                <!-- Cards will be dynamically injected here -->
+            </section>
+        </main>
+
+        <!-- Floating Buttons on Right Bottom -->
+        <div class="floating-buttons">
+            <button class="floating-btn" title="Help" aria-label="Help">
+                ?
+            </button>
+            <button class="floating-btn" title="Team" aria-label="Team">
+                &#128101;
+            </button>
+            <button class="floating-btn" title="Calendar" aria-label="Calendar">
+                &#128197;
+            </button>
+        </div>
+
+        <!-- Load JS at end -->
+        <script src="script.js"></script>
+    </body>
+</html>
